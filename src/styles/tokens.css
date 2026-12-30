@@ -1,0 +1,26 @@
+@font-face { font-family: 'AptosHere'; font-weight: 700; src: local('Aptos Bold'), url('../../assets/fonts/Aptos-Bold.ttf'); }
+/* TODO: MODIFIER ICI : dépose les fichiers Aptos dans assets/fonts/ (si ta licence le permet) */
+@font-face { font-family: 'AptosHere'; font-weight: 400; src: local('Aptos'), url('../../assets/fonts/Aptos.ttf'); }
+@font-face { font-family: 'AptosHere'; font-weight: 600; src: local('Aptos SemiBold'), url('../../assets/fonts/Aptos-SemiBold.ttf'); }
+@font-face { font-family: 'AptosHere'; font-weight: 900; src: local('Aptos Black'), url('../../assets/fonts/Aptos-Black.ttf'); }
+/* Charte HERE : codes HEX officiels de tes planches. */
+:root {
+  --brun: #680f05;
+  --terracotta: #ff452c;
+  --jaune: #ffed80;
+  --ocre: #ba9c08;
+  --creme: #faf1e8;
+  --olive: #555e00;
+  --chartreuse: #eaff6e;
+  --violet: #4d4dff;
+  --nuit: #191951;
+  --prune: #590e57;
+  --rose: #ff64f4;
+  --noir: #000;
+  --police: 'AptosHere', 'Aptos', 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Duos de couleurs (menu Paramètres) */
+[data-duo="ocre"]   { --terracotta: #ffed80; --brun: #6b5e12; }
+[data-duo="nuit"]   { --terracotta: #4d4dff; --brun: #191951; }
+[data-duo="olive"]  { --terracotta: #eaff6e; --brun: #555e00; }
